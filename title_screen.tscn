@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dcm2tkmko20d3"]
+
+[ext_resource type="Script" uid="uid://bgm78j1s6c3tn" path="res://title_screen.gd" id="1_ak2if"]
+[ext_resource type="Texture2D" uid="uid://b5ea7awucxkeu" path="res://Drawing.png" id="1_v6p8y"]
+
+[node name="TitleScreen" type="Node2D" unique_id=589805714]
+script = ExtResource("1_ak2if")
+
+[node name="Background" type="TextureRect" parent="." unique_id=590593562]
+offset_left = -3.0
+offset_right = 1909.0
+offset_bottom = 948.0
+scale = Vector2(0.60000026, 0.6800002)
+texture = ExtResource("1_v6p8y")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=403316329]
+offset_left = 432.0
+offset_top = 92.0
+offset_right = 1130.333
+offset_bottom = 255.23529
+theme_override_constants/outline_size = 40
+theme_override_font_sizes/normal_font_size = 108
+text = "Simple WWG"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=458580356]
+offset_left = 54.0
+offset_top = 356.0
+offset_right = 305.0
+offset_bottom = 574.0
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=64885140]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Start"
+
+[node name="Button2" type="Button" parent="VBoxContainer" unique_id=468532224]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Settings"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=291567796]
+layout_mode = 2
+theme_override_constants/outline_size = 14
+theme_override_font_sizes/font_size = 26
+text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Quit" to="." method="_on_quit_pressed"]
